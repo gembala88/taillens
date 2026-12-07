@@ -141,7 +141,7 @@ generated with real data on 2026-12-07.
 
 ## Demo video
 
-[Watch the 3-minute demo](https://www.youtube.com/watch?v=REPLACE_WITH_VIDEO_ID)
+[Watch the 3-minute demo](https://youtu.be/GYvUOBOTQCw)
 — due-diligence on BONK, then watch mode explaining a move.
 (The script is in [`demo/demo-script.md`](demo/demo-script.md).)
 
