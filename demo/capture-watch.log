@@ -1,0 +1,11 @@
+snapshot A price: 0.002094220898 vol24h: 3151175.44305105
+snapshot B price: 0.001966799209 vol24h: 3162949.16009372
+## Why did Forever Laura (LAURA) move?
+
+- Price: $0.0020942209 -> $0.0019667992 (-6.1%)
+- 24h volume: $3.15M -> $3.16M (+0.4%)
+- Liquidity: $53.3K -> $48.7K (-8.7%)
+
+No single cause is visible in the fetched data: the move is not matched by a volume surge, a liquidity shift or new pools in this window.
+
+Sources: [GeckoTerminal API (dev fallback)](https://www.geckoterminal.com/solana/tokens/HaPNBJRytrx27CxZAppiFPbP5JAHzSXHAXfiHKhhpump), Solana pools via the same feed.

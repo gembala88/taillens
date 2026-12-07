@@ -1,0 +1,12 @@
+$ taillens watch HaPNBJRytrx27CxZAppiFPbP5JAHzSXHAXfiHKhhpump --interval 300 --threshold 15
+
+## Why did Forever Laura (LAURA) move?
+
+- Price: $0.0020942209 -> $0.0019667992 (-6.1%)
+- 24h volume: $3.15M -> $3.16M (+0.4%)
+- Liquidity: $53.3K -> $48.7K (-8.7%)
+
+What the data shows:
+- liquidity fell 9%, which amplifies price swings.
+
+Sources: [GeckoTerminal API (dev fallback)](https://www.geckoterminal.com/solana/tokens/HaPNBJRytrx27CxZAppiFPbP5JAHzSXHAXfiHKhhpump), Solana pools via the same feed.

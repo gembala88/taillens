@@ -1,0 +1,150 @@
+{
+  "token": {
+    "address": "DezXAZ8z7PnrnRJjz3wXBoRgixCa6xjnB7YaB1pPB263",
+    "name": "Bonk",
+    "symbol": "Bonk",
+    "price_usd": 1.923010285e-06,
+    "fdv_usd": 169213871.287087,
+    "market_cap_usd": 169213871.621813,
+    "total_reserve_usd": 1306312.9065232137,
+    "volume_24h_usd": 991155.244082168,
+    "price_change_24h_pct": 1.33,
+    "source_url": "https://www.geckoterminal.com/solana/tokens/DezXAZ8z7PnrnRJjz3wXBoRgixCa6xjnB7YaB1pPB263"
+  },
+  "pools": [
+    {
+      "address": "solana_5zpyutJu9ee6jFymDGoK7F6S5Kczqtc9FomP3ueKuyA9",
+      "name": "Bonk / SOL",
+      "dex": "orca",
+      "price_usd": 1.923356074e-06,
+      "reserve_usd": 190597.1314,
+      "volume_24h_usd": 385077.246231996,
+      "price_change_24h_pct": 1.33,
+      "txns_24h": 14988,
+      "created_at": "2026-05-01T00:00:04Z",
+      "source_url": "https://www.geckoterminal.com/solana/pools/solana_5zpyutJu9ee6jFymDGoK7F6S5Kczqtc9FomP3ueKuyA9"
+    },
+    {
+      "address": "solana_31p1hptjhFo6ZD8oBqkfutNXQKGGPyi7YcEAfsyKW777",
+      "name": "Bonk / USDC",
+      "dex": "meteora",
+      "price_usd": 1.934372886e-06,
+      "reserve_usd": 187442.3619,
+      "volume_24h_usd": 219066.299369027,
+      "price_change_24h_pct": 1.19,
+      "txns_24h": 2540,
+      "created_at": "2026-05-01T01:08:20Z",
+      "source_url": "https://www.geckoterminal.com/solana/pools/solana_31p1hptjhFo6ZD8oBqkfutNXQKGGPyi7YcEAfsyKW777"
+    },
+    {
+      "address": "solana_5Dp922oSaj9rdLHTxZzq1B7QV7KmwY7U7K1JNCRhc45J",
+      "name": "Bonk / USDC",
+      "dex": "zerofi",
+      "price_usd": 1.928807569e-06,
+      "reserve_usd": 61679.2145,
+      "volume_24h_usd": 232852.541947924,
+      "price_change_24h_pct": 1.69,
+      "txns_24h": 3334,
+      "created_at": "2026-06-16T19:28:58Z",
+      "source_url": "https://www.geckoterminal.com/solana/pools/solana_5Dp922oSaj9rdLHTxZzq1B7QV7KmwY7U7K1JNCRhc45J"
+    },
+    {
+      "address": "solana_3ne4mWqdYuNiYrYZC9TrA3FcfuFdErghH97vNPbjicr1",
+      "name": "Bonk / SOL",
+      "dex": "orca",
+      "price_usd": 1.926220903e-06,
+      "reserve_usd": 48112.4765,
+      "volume_24h_usd": 7529.4121474231,
+      "price_change_24h_pct": 1.3,
+      "txns_24h": 889,
+      "created_at": "2023-07-05T14:33:04Z",
+      "source_url": "https://www.geckoterminal.com/solana/pools/solana_3ne4mWqdYuNiYrYZC9TrA3FcfuFdErghH97vNPbjicr1"
+    },
+    {
+      "address": "solana_AtcGozT6i1GR3wJAjVwRwmt7qbHqZrBUqKs2DcMAKoVe",
+      "name": "Bonk / SOL",
+      "dex": "meteora",
+      "price_usd": 1.946431162e-06,
+      "reserve_usd": 30962.783,
+      "volume_24h_usd": 10090.3588940926,
+      "price_change_24h_pct": 2.31,
+      "txns_24h": 137,
+      "created_at": "2024-03-19T03:11:43Z",
+      "source_url": "https://www.geckoterminal.com/solana/pools/solana_AtcGozT6i1GR3wJAjVwRwmt7qbHqZrBUqKs2DcMAKoVe"
+    }
+  ],
+  "mint_info": {
+    "mint_authority": null,
+    "freeze_authority": null,
+    "decimals": 5,
+    "supply": "8799426222903005092",
+    "supply_ui": 87994262229030.05,
+    "is_initialized": true
+  },
+  "holders": null,
+  "top10_share_pct": null,
+  "score": {
+    "score": 90.0,
+    "verdict": "PASS",
+    "breakdown": [
+      {
+        "name": "Liquidity ($1.31M across pools)",
+        "points": 25.0,
+        "max": 25,
+        "reasons": [
+          "total reserve $1.31M"
+        ]
+      },
+      {
+        "name": "Mint / freeze authority",
+        "points": 20,
+        "max": 20,
+        "reasons": [
+          "mint authority renounced (+12)",
+          "freeze authority renounced (+8)"
+        ]
+      },
+      {
+        "name": "Holder concentration",
+        "points": 10.0,
+        "max": 20,
+        "reasons": [
+          "top-10 holder share unknown, scored neutral (+10)"
+        ]
+      },
+      {
+        "name": "Volume / activity",
+        "points": 10.0,
+        "max": 10,
+        "reasons": [
+          "24h volume $991.2K is 76% of liquidity (+10)"
+        ]
+      },
+      {
+        "name": "Price stability",
+        "points": 10.0,
+        "max": 10,
+        "reasons": [
+          "24h price move +1.3% (+10.0)"
+        ]
+      },
+      {
+        "name": "Supply / FDV",
+        "points": 10.0,
+        "max": 10,
+        "reasons": [
+          "circulating 100% of FDV (+10)"
+        ]
+      },
+      {
+        "name": "Transparency",
+        "points": 5,
+        "max": 5,
+        "reasons": [
+          "project description present (+3), links present (+2)"
+        ]
+      }
+    ]
+  },
+  "source": "GeckoTerminal API (dev fallback)"
+}

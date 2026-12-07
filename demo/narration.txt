@@ -1,0 +1,6 @@
+Narator: TailLens. Due diligence for Solana's long tail.
+Narator: Every day, hundreds of new tokens launch on Solana. Most are noise. Some are traps. TailLens tells you which is which — in ten seconds.
+Narator: Give it any Solana token. It pulls live market and onchain data from the CoinGecko API — price, liquidity, pools — and checks the mint on Solana itself. Is the mint authority renounced? Can the supply be frozen? Who holds the tokens? Every number is scored and explained. Eighty-five out of a hundred — a pass. And every figure links to the data behind it, so you can verify each one.
+Narator: TailLens also watches. When a token moves sharply, it explains why — from live volume, liquidity, and new pools. No invented causes: if the data shows nothing, it says so.
+Narator: CoinGecko API drives the market data. Solana RPC drives the onchain checks. The score is transparent — every point has a reason. Open source, command line, one API key.
+Narator: Built for the CoinGecko API times Superteam hackathon. TailLens — know the token before you touch it.
